@@ -223,7 +223,7 @@
       "movement": "3",
       "actionType": "Defense",
       "cardText": "Ignore all minion defense modifiers.\n**This round:** You are immune to attack actions of all enemy heroes, except this attacker.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "P4",
@@ -371,7 +371,7 @@
       "actionType": "Attack - Ranged",
       "rangeRadius": "3",
       "cardText": "Target a unit in range and in a straight line with no units or terrain between you.",
-      "itemIcon": "Radius"
+      "itemIcon": "Defense"
     },
     {
       "id": "G3A",
@@ -408,7 +408,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "An enemy hero in radius with two or more cards in hand chooses one of those cards.\nGuess that card's color, then reveal it.\nIf you guessed correctly, discard that card; otherwise may repeat once or gain 2 coins.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -448,7 +448,8 @@
       "attack": "6",
       "actionType": "Attack - Ranged",
       "rangeRadius": "4",
-      "cardText": "Target a unit in range and in a straight line with no units or terrain between you."
+      "cardText": "Target a unit in range and in a straight line with no units or terrain between you.",
+      "itemIcon": "Defense"
     },
     {
       "id": "P4",
@@ -616,7 +617,7 @@
       "movement": "2",
       "actionType": "Skill",
       "cardText": "An enemy hero adjacent to you who has played an attack card this turn discards a card, or is defeated.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "G3A",
@@ -696,8 +697,8 @@
       "cardName": "Throwing Spear",
       "tier": "III",
       "color": "Red",
-      "defense": "8",
-      "movement": "7",
+      "defense": "7",
+      "movement": "4",
       "attack": "4",
       "actionType": "Attack - Ranged",
       "rangeRadius": "2",
@@ -922,7 +923,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Swap with either a unit adjacent to you, or with an enemy hero in radius who is adjacent to 3 or more obstacles.\nMove up to 2 spaces.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -968,7 +969,7 @@
       "movement": "3",
       "actionType": "Skill",
       "rangeRadius": "3",
-      "cardText": "An enemy hero in radius **chooses one** \u2014 \\n\u2022 You place that hero in a space in radius.\\n\u2022 You gain 3 coins. If you have 13 or more coins you alone win the game.",
+      "cardText": "An enemy hero in radius **chooses one** \u2014 \n\u2022 You place that hero in a space in radius.\n\u2022 You gain 3 coins. If you have 13 or more coins you alone win the game.",
       "itemIcon": "Attack"
     },
     {
@@ -989,7 +990,7 @@
       "movement": "3",
       "attack": "5+",
       "actionType": "Attack",
-      "cardText": "**Choose one** \u2014 \\n\u2022 Before the attack: Move 1, 2 or 3 spaces in a straight line. Target a hero adjacent to you in the direction of the move; +2 Attack.\\n\u2022 Target a unit adjacent to you.",
+      "cardText": "**Choose one** \u2014 \n\u2022 Before the attack: Move 1, 2 or 3 spaces in a straight line. Target a hero adjacent to you in the direction of the move; +2 Attack.\n\u2022 Target a unit adjacent to you.",
       "itemIcon": "Movement"
     },
     {
@@ -1002,7 +1003,7 @@
       "movement": "3",
       "actionType": "Skill",
       "rangeRadius": "4",
-      "cardText": "An enemy hero in radius, adjacent to another enemy unit and not adjacent to you, discards a card if able.\\nMay repeat once on a different target.",
+      "cardText": "An enemy hero in radius, adjacent to another enemy unit and not adjacent to you, discards a card if able.\nMay repeat once on a different target.",
       "itemIcon": "Initiative"
     },
     {
@@ -1038,7 +1039,7 @@
       "attack": "4",
       "actionType": "Attack - Ranged",
       "rangeRadius": "2",
-      "cardText": "Target a unit in range and in a straight line.\\nAfter the attack: Move up to 3 spaces in the opposite direction.",
+      "cardText": "Target a unit in range and in a straight line.\nAfter the attack: Move up to 3 spaces in the opposite direction.",
       "itemIcon": "Radius"
     },
     {
@@ -1050,7 +1051,7 @@
       "defense": "2",
       "movement": "1",
       "actionType": "Basic Skill",
-      "cardText": "**Choose one** \u2014 \\n\u2022 Push an enemy hero adjacent to you up to 4 spaces; if that hero is pushed into another zone that hero discards a card or is defeated.\\n\u2022 Defeat a minion adjacent to you."
+      "cardText": "**Choose one** \u2014 \n\u2022 Push an enemy hero adjacent to you up to 4 spaces; if that hero is pushed into another zone that hero discards a card or is defeated.\n\u2022 Defeat a minion adjacent to you."
     },
     {
       "id": "R2B",
@@ -1063,7 +1064,7 @@
       "attack": "4",
       "actionType": "Attack - Ranged",
       "rangeRadius": "2",
-      "cardText": "Target a unit in range and in a straight line.\\nAfter the attack: Move up to 2 spaces in the opposite direction.",
+      "cardText": "Target a unit in range and in a straight line.\nAfter the attack: Move up to 2 spaces in the opposite direction.",
       "itemIcon": "Defense"
     },
     {
@@ -1138,7 +1139,7 @@
       "movement": "3",
       "attack": "4+",
       "actionType": "Attack",
-      "cardText": "**Choose one** \u2014 \\n\u2022 Before the attack: Move 1 space. Target a hero adjacent to you in the direction of the move; +2 Attack.\\n\u2022 Target a unit adjacent to you."
+      "cardText": "**Choose one** \u2014 \n\u2022 Before the attack: Move 1 space. Target a hero adjacent to you in the direction of the move; +2 Attack.\n\u2022 Target a unit adjacent to you."
     },
     {
       "id": "R2A",
@@ -1150,7 +1151,7 @@
       "movement": "3",
       "attack": "5+",
       "actionType": "Attack",
-      "cardText": "**Choose one** \u2014 \\n\u2022 Before the attack: Move 1 or 2 spaces in a straight line. Target a hero adjacent to you in the direction of the move; +2 Attack.\\n\u2022 Target a unit adjacent to you.",
+      "cardText": "**Choose one** \u2014 \n\u2022 Before the attack: Move 1 or 2 spaces in a straight line. Target a hero adjacent to you in the direction of the move; +2 Attack.\n\u2022 Target a unit adjacent to you.",
       "itemIcon": "Initiative"
     },
     {
@@ -1163,7 +1164,7 @@
       "movement": "3",
       "actionType": "Skill",
       "rangeRadius": "3",
-      "cardText": "An enemy hero in radius **chooses one** \u2014 \\n\u2022 You place that hero in a space in radius.\\n\u2022 You gain 2 coins.",
+      "cardText": "An enemy hero in radius **chooses one** \u2014 \n\u2022 You place that hero in a space in radius.\n\u2022 You gain 2 coins.",
       "itemIcon": "Attack"
     },
     {
@@ -1407,7 +1408,7 @@
       "actionType": "Skill",
       "rangeRadius": "1",
       "cardText": "Respawn a friendly minion in an empty friendly spawn point in radius in the battle zone.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "G3A",
@@ -1524,7 +1525,7 @@
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
       "cardText": "Swap with an enemy hero in range who has already resolved a card this turn.",
-      "itemIcon": "Radius"
+      "itemIcon": "Attack"
     },
     {
       "id": "B3A",
@@ -1587,6 +1588,7 @@
       "movement": "3",
       "attack": "5",
       "actionType": "Attack",
+      "rangeRadius": "3",
       "cardText": "Target a unit adjacent to you. After the attack:\nYou may place 3 Glitch tokens in radius, with at least two spaces between each token;\nif you do, up to 1 enemy hero in radius swaps with a Glitch token of their choice.\nEnd of turn: Remove all Glitch tokens.",
       "itemIcon": "Defense"
     },
@@ -1601,7 +1603,7 @@
       "attack": "12",
       "actionType": "Attack",
       "cardText": "Target a unit adjacent to you; when defending, the enemy hero must use the Initiative value of their card and items instead of the Defense value of their card and items.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "R3B",
@@ -1831,7 +1833,7 @@
       "attack": "4",
       "actionType": "Attack",
       "cardText": "Choose one \u2014\n\u2022 Before the attack: If you have one or more cards in the discard, move up to 3 spaces. Target a hero adjacent to you.\n\u2022 Target a unit adjacent to you.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "DH",
@@ -2046,7 +2048,7 @@
       "movement": "2",
       "actionType": "Skill",
       "cardText": "Choose and cast one spell in the spellbook \u2014\n\u2022 \"Suggestion\"\n\u2022 \"Dominate Person\"\n\u2022 \"Power Word Kill\"\n( Command a weakened foe within earshot to perish instantly. )",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "R3A",
@@ -2252,8 +2254,7 @@
       "movement": "1",
       "attack": "1",
       "actionType": "Basic Skill",
-      "cardText": "Target a hero adjacent to you.\nIf the target is not defeated, After the attack:\nIf able, move 3 spaces in a straight line.",
-      "itemIcon": "Attack"
+      "cardText": "Target a hero adjacent to you.\nIf the target is not defeated, After the attack:\nIf able, move 3 spaces in a straight line."
     },
     {
       "id": "B3B",
@@ -2334,7 +2335,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Swap with an enemy hero in radius.\nYou may move 1 space.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "G3A",
@@ -2358,237 +2359,483 @@
       "cardText": "You choose the next action, and how it is performed, for a hero you target with the \u201cHurry Up!\u201d."
     }
   ],
-  "Min": [
+  "Ignatia": [
     {
-      "id": "R2A",
-      "initiative": "7",
-      "cardName": "Bullrush",
-      "tier": "II",
-      "color": "Red",
-      "defense": "8",
-      "movement": "3",
-      "attack": "6",
-      "actionType": "Attack",
-      "cardText": "Before the attack: Move 2 or 3 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",
-      "itemIcon": "Initiative"
+      "id": "D",
+      "initiative": "11",
+      "cardName": "Chaos Bolt",
+      "tier": "Basic",
+      "color": "Gold",
+      "defense": "2",
+      "movement": "1",
+      "attack": "2",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Target a minion adjacent to you.\n\nRed Coin: Target a hero in range."
+    },
+    {
+      "id": "DH",
+      "initiative": "10",
+      "cardName": "Unreliable Jolt",
+      "tier": "H",
+      "color": "Gold",
+      "defense": "1",
+      "movement": "1",
+      "attack": "1",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "2",
+      "cardText": "Blue Coin: Target a hero adjacent to you.\n\nRed Coin: Target a hero not adjacent to you."
     },
     {
       "id": "S",
-      "initiative": "12",
-      "cardName": "Bulwark",
+      "initiative": "1",
+      "cardName": "Equilibrium",
       "tier": "Basic",
       "color": "Silver",
-      "defense": "4",
+      "defense": "7",
       "actionType": "Basic Skill",
-      "rangeRadius": "4",
-      "cardText": "You may retrieve a discarded card. This turn: You and friendly units in radius cannot be moved, pushed, swapped or placed by enemy heroes."
+      "cardText": "This round: Each time you perform or repeat a primary action, you may apply either Blue Coin or Red Coin card text, regardless of the Tie Breaker coin."
     },
     {
       "id": "R1",
       "initiative": "7",
-      "cardName": "Mad Dash",
+      "cardName": "Playing With Fire",
       "tier": "I",
       "color": "Red",
-      "defense": "7",
+      "defense": "4",
       "movement": "3",
-      "attack": "6",
-      "actionType": "Attack",
-      "cardText": "Before the attack: Move 2 spaces in a straight line to a space adjacent to an enemy unit, then target that unit. (If you cannot make this move, you cannot attack.)"
+      "attack": "3",
+      "actionType": "Attack - Ranged",
+      "rangeRadius": "2",
+      "cardText": "Blue Coin: Target a unit in range not in a straight line.\n\nRed Coin: Target a unit in range in a straight line."
     },
     {
       "id": "G1",
-      "initiative": "6",
-      "cardName": "Shield",
+      "initiative": "5",
+      "cardName": "Path of Ashes",
       "tier": "I",
       "color": "Green",
-      "defense": "4",
+      "defense": "2",
       "movement": "2",
       "actionType": "Skill",
-      "rangeRadius": "1",
-      "cardText": "This round: When any friendly minion in radius is defeated you may discard a silver card. If you do, the minion is not removed. (The enemy hero still gains the coins for defeating the minion.)"
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Move up to 2 spaces in a straight line.\nPlace a [Magma] token in each empty space you moved through, or out of.\n\nRed Coin: Place up to 2 [Magma] tokens in radius."
     },
     {
-      "id": "D",
-      "initiative": "11",
-      "cardName": "Onslaught",
-      "tier": "Basic",
-      "color": "Gold",
+      "id": "B1",
+      "initiative": "9",
+      "cardName": "Abrupt Combustion",
+      "tier": "I",
+      "color": "Blue",
       "defense": "3",
-      "movement": "1",
-      "attack": "4",
-      "actionType": "Basic Attack",
-      "cardText": "Target a unit adjacent to you. After the attack: Move into the space it occupied, if able."
+      "movement": "3",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: An enemy hero in radius adjacent to a token or to a minion discards a card, if able.\n\nRed Coin: Remove an enemy minion in radius adjacent to an enemy hero."
     },
     {
-      "id": "G2B",
-      "initiative": "5",
-      "cardName": "War Drummer",
+      "id": "R2A",
+      "initiative": "7",
+      "cardName": "Erratic Fireblast",
       "tier": "II",
-      "color": "Green",
+      "color": "Red",
       "defense": "5",
-      "movement": "2",
-      "actionType": "Skill - Ranged",
-      "rangeRadius": "4",
-      "cardText": "A friendly hero in range gains 1 coin; if any hero was defeated this round, that friendly hero gains 3 coins instead.",
+      "movement": "3",
+      "attack": "3",
+      "actionType": "Attack - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Target a unit in range not in a straight line.\n\nRed Coin: Target a unit in range in a straight line.",
       "itemIcon": "Defense"
     },
     {
       "id": "R2B",
       "initiative": "7",
-      "cardName": "Throwing Axe",
+      "cardName": "Crack of Doom",
       "tier": "II",
       "color": "Red",
-      "defense": "7",
-      "movement": "4",
-      "attack": "3",
+      "defense": "6",
+      "movement": "3",
+      "attack": "5",
       "actionType": "Attack - Ranged",
-      "rangeRadius": "2",
-      "cardText": "Choose one \u2014 * Target a unit adjacent to you. * You may discard a card; if you do, target a unit in range.",
+      "rangeRadius": "5",
+      "cardText": "Blue Coin: Target a unit adjacent to you.\n\nRed Coin: Target a unit at maximum range.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "G2A",
+      "initiative": "5",
+      "cardName": "Path of Cinders",
+      "tier": "II",
+      "color": "Green",
+      "defense": "2",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "4",
+      "cardText": "Blue Coin: Move up to 3 spaces in a straight line.\nPlace a [Magma] token in each empty space you moved through, or out of.\n\nRed Coin: Place up to 3 [Magma] tokens in radius.",
       "itemIcon": "Defense"
     },
     {
-      "id": "B2B",
-      "initiative": "9",
-      "cardName": "Shield Bash",
+      "id": "G2B",
+      "initiative": "5",
+      "cardName": "Unstable Portal",
       "tier": "II",
-      "color": "Blue",
-      "defense": "6",
+      "color": "Green",
+      "defense": "2",
       "movement": "2",
       "actionType": "Skill",
-      "cardText": "An enemy hero adjacent to you who has played an attack card this turn discards a card, if able.",
+      "rangeRadius": "4",
+      "cardText": "Blue Coin: Swap with a friendly unit in radius.\n\nRed Coin: Swap with an enemy unit in radius.",
       "itemIcon": "Attack"
     },
     {
       "id": "B2A",
       "initiative": "9",
-      "cardName": "Mighty Punch",
+      "cardName": "Spontaneous Immolation",
       "tier": "II",
       "color": "Blue",
-      "defense": "6",
-      "movement": "2",
+      "defense": "4",
+      "movement": "3",
       "actionType": "Skill",
-      "cardText": "You may move 1 space. Push an enemy unit or a token adjacent to you up to 2 spaces.",
-      "itemIcon": "Initiative"
-    },
-    {
-      "id": "B1",
-      "initiative": "8",
-      "cardName": "Brutal Jab",
-      "tier": "I",
-      "color": "Blue",
-      "defense": "5",
-      "movement": "2",
-      "actionType": "Skill",
-      "cardText": "You may move 1 space. Push an enemy unit or a token adjacent to you up to 1 space."
-    },
-    {
-      "id": "B3A",
-      "initiative": "9",
-      "cardName": "Savage Kick",
-      "tier": "III",
-      "color": "Blue",
-      "defense": "6",
-      "movement": "2",
-      "actionType": "Skill",
-      "cardText": "Move up to 2 spaces. Push an enemy unit or a token adjacent to you up to 2 spaces.",
-      "itemIcon": "Initiative"
-    },
-    {
-      "id": "B3B",
-      "initiative": "9",
-      "cardName": "Counterattack",
-      "tier": "III",
-      "color": "Blue",
-      "defense": "6",
-      "movement": "2",
-      "actionType": "Skill",
-      "cardText": "An enemy hero adjacent to you who has played an attack card this turn discards a card, or is defeated.",
-      "itemIcon": "Radius"
-    },
-    {
-      "id": "G3A",
-      "initiative": "5",
-      "cardName": "Fortify",
-      "tier": "III",
-      "color": "Green",
-      "defense": "5",
-      "movement": "2",
-      "actionType": "Skill",
-      "rangeRadius": "2",
-      "cardText": "This round: When any friendly minion in radius is defeated you may discard a basic card. If you do, the minion is not removed.",
-      "itemIcon": "Attack"
-    },
-    {
-      "id": "G2A",
-      "initiative": "5",
-      "cardName": "Bolster",
-      "tier": "II",
-      "color": "Green",
-      "defense": "5",
-      "movement": "2",
-      "actionType": "Skill",
-      "rangeRadius": "2",
-      "cardText": "This round: When any friendly minion in radius is defeated you may discard a silver card. If you do, the minion is not removed.",
-      "itemIcon": "Attack"
-    },
-    {
-      "id": "G3B",
-      "initiative": "5",
-      "cardName": "Master Skald",
-      "tier": "III",
-      "color": "Green",
-      "defense": "5",
-      "movement": "2",
-      "actionType": "Skill - Ranged",
       "rangeRadius": "4",
-      "cardText": "A friendly hero in range gains 2 coins; if any hero was defeated this round, that friendly hero gains 4 coins instead.",
-      "itemIcon": "Defense"
+      "cardText": "Blue Coin: An enemy hero in radius adjacent to a token or to a minion discards a card, if able.\n\nRed Coin: Remove an enemy minion in radius adjacent to an enemy hero.",
+      "itemIcon": "Attack"
     },
     {
-      "id": "P4",
-      "cardName": "One Man Army",
-      "tier": "IV",
-      "color": "Purple",
-      "actionType": "Ultimate",
-      "cardText": "During minion battle you count as a heavy minion; if you would be removed, lose the push instead."
+      "id": "B2B",
+      "initiative": "9",
+      "cardName": "Searing Heat",
+      "tier": "II",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "3",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Move a friendly hero in radius 2 spaces in a straight line.\n\nRed Coin: Move an enemy hero in radius 2 spaces in a straight line.",
+      "itemIcon": "Initiative"
     },
     {
       "id": "R3A",
       "initiative": "8",
-      "cardName": "Furious Charge",
+      "cardName": "Loosely-Aimed Firebolts",
       "tier": "III",
       "color": "Red",
-      "defense": "8",
+      "defense": "5",
       "movement": "3",
-      "attack": "7",
-      "actionType": "Attack",
-      "cardText": "Before the attack: Move 2, 3, or 4 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",
-      "itemIcon": "Movement"
-    },
-    {
-      "id": "DH",
-      "initiative": "10",
-      "cardName": "Leap Forward",
-      "tier": "H",
-      "color": "Gold",
-      "defense": "3",
-      "movement": "1",
-      "attack": "3",
-      "actionType": "Basic Attack",
-      "cardText": "Target a hero adjacent to you. After the attack: Move into the space it occupied, if able."
+      "attack": "4",
+      "actionType": "Attack - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Target a unit in range not in a straight line.\n\nRed Coin: Target a unit in range in a straight line.\nMay repeat once on a different hero.",
+      "itemIcon": "Radius"
     },
     {
       "id": "R3B",
       "initiative": "8",
-      "cardName": "Throwing Spear",
+      "cardName": "Imminent Eruption",
       "tier": "III",
       "color": "Red",
-      "defense": "8",
-      "movement": "7",
-      "attack": "4",
+      "defense": "6",
+      "movement": "3",
+      "attack": "6",
       "actionType": "Attack - Ranged",
+      "rangeRadius": "5",
+      "cardText": "Blue Coin: Target a unit adjacent to you.\nMay repeat once on a minion.\n\nRed Coin: Target a unit at maximum range.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "G3A",
+      "initiative": "4",
+      "cardName": "Path of Flames",
+      "tier": "III",
+      "color": "Green",
+      "defense": "3",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "4",
+      "cardText": "Blue Coin: Move up to 4 spaces in a straight line.\nPlace a [Magma] token in each empty space you moved through, or out of.\n\nRed Coin: Place up to 4 [Magma] tokens in radius.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "G3B",
+      "initiative": "4",
+      "cardName": "Chaos Gate",
+      "tier": "III",
+      "color": "Green",
+      "defense": "3",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "4",
+      "cardText": "Blue Coin: Swap with a friendly unit in radius.\nYou may move that unit 1 space.\n\nRed Coin: Swap with an enemy unit in radius.\nYou may move 1 space.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "B3A",
+      "initiative": "10",
+      "cardName": "Violent Conflagration",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "3",
+      "actionType": "Skill",
+      "rangeRadius": "4",
+      "cardText": "Blue Coin: An enemy hero in radius adjacent to a token or to a minion discards a card, or is defeated.\n\nRed Coin: Defeat an enemy minion in radius adjacent to an enemy hero.",
+      "itemIcon": "Range"
+    },
+    {
+      "id": "B3B",
+      "initiative": "10",
+      "cardName": "Scorching Blaze",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "3",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Blue Coin: Move a friendly hero in radius 2 or 3 spaces in a straight line.\n\nRed Coin: Move an enemy hero in radius 2 or 3 spaces in a straight line.",
+      "itemIcon": "Movement"
+    },
+    {
+      "id": "P4",
+      "cardName": "Chaos Incarnate",
+      "tier": "IV",
+      "color": "Purple",
+      "actionType": "Ultimate",
+      "cardText": "The first time each turn after you perform a primary action, you may flip the Tie Breaker coin; if you do, you may perform that action again, choosing different targets."
+    }
+  ],
+  "Min": [
+    {
+      "id": "D",
+      "initiative": "13",
+      "cardName": "Fast as Lightning",
+      "tier": "Basic",
+      "color": "Gold",
+      "defense": "1",
+      "movement": "1",
+      "attack": "2",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "1",
+      "cardText": "Target a unit in range. After the attack: Apply the \"After the attack\" text of your resolved or discarded red card.\n( If it has radius, use that card's value. )"
+    },
+    {
+      "id": "DH",
+      "initiative": "12",
+      "cardName": "Chop Down",
+      "tier": "H",
+      "color": "Gold",
+      "defense": "1",
+      "movement": "1",
+      "attack": "1",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "1",
+      "cardText": "Target a hero adjacent to you. After the attack: Apply the \"After the attack\" text of your resolved or discarded red card."
+    },
+    {
+      "id": "S",
+      "initiative": "12",
+      "cardName": "Smoke Bomb",
+      "tier": "Basic",
+      "color": "Silver",
+      "defense": "1",
+      "actionType": "Basic Skill",
+      "rangeRadius": "3",
+      "cardText": "Place the Smoke bomb token in radius; enemy heroes cannot target you or another unit if the Smoke bomb token is on a straight line between that enemy hero and their target."
+    },
+    {
+      "id": "P4",
+      "cardName": "Flurry of Blows",
+      "tier": "IV",
+      "color": "Purple",
+      "actionType": "Ultimate",
+      "cardText": "Each time after you perform an attack action, you may repeat it once on a different target."
+    },
+    {
+      "id": "R1",
+      "initiative": "9",
+      "cardName": "Crane Stance",
+      "tier": "I",
+      "color": "Red",
+      "defense": "5",
+      "movement": "5",
+      "attack": "3",
+      "actionType": "Attack",
+      "cardText": "Target a unit adjacent to you.\nAfter the attack: Push an enemy unit adjacent to you up to 3 spaces."
+    },
+    {
+      "id": "R2A",
+      "initiative": "9",
+      "cardName": "Tiger Stance",
+      "tier": "II",
+      "color": "Red",
+      "defense": "5",
+      "movement": "5",
+      "attack": "4",
+      "actionType": "Attack",
+      "cardText": "Target a unit adjacent to you.\nAfter the attack: You may move 1 space to a space adjacent to the target. Push an enemy unit adjacent to you up to 3 spaces.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "R2B",
+      "initiative": "9",
+      "cardName": "Viper Stance",
+      "tier": "II",
+      "color": "Red",
+      "defense": "5",
+      "movement": "5",
+      "attack": "5",
+      "actionType": "Attack",
+      "rangeRadius": "4",
+      "cardText": "Target a unit adjacent to you.\nAfter the attack: You may swap with a Smoke bomb in radius.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "R3A",
+      "initiative": "10",
+      "cardName": "Dragon Stance",
+      "tier": "III",
+      "color": "Red",
+      "defense": "6",
+      "movement": "5",
+      "attack": "4",
+      "actionType": "Attack",
+      "cardText": "Target a unit adjacent to you.\nAfter the attack: You may move 1 or 2 spaces to a space adjacent to the target. Push an enemy unit adjacent to you up to 3 spaces.",
+      "itemIcon": "Movement"
+    },
+    {
+      "id": "R3B",
+      "initiative": "10",
+      "cardName": "Cobra Stance",
+      "tier": "III",
+      "color": "Red",
+      "defense": "6",
+      "movement": "5",
+      "attack": "5",
+      "actionType": "Attack",
+      "rangeRadius": "4",
+      "cardText": "Target a unit adjacent to you.\nAfter the attack: You may swap with a Smoke bomb in radius; if you do, you may place the Smoke bomb into a space in radius.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "B1",
+      "initiative": "10",
+      "cardName": "Trip Mine",
+      "tier": "I",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Place 2 Mine tokens, 1 blast and 1 dud, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able."
+    },
+    {
+      "id": "B2A",
+      "initiative": "11",
+      "cardName": "Death Grenade",
+      "tier": "II",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "2",
+      "actionType": "Skill",
       "rangeRadius": "2",
-      "cardText": "Choose one \u2014 * Target a unit adjacent to you. * You may discard a card. If you have a card in the discard, target a unit in range.",
+      "cardText": "Place a Grenade token into a space in radius. End of turn: Up to 1 enemy hero adjacent to that token discards a card, or is defeated. Remove the Grenade token.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "B2B",
+      "initiative": "11",
+      "cardName": "Cluster Mine",
+      "tier": "II",
+      "color": "Blue",
+      "defense": "4",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Place 3 Mine tokens, 1 blast and 2 duds, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "B3A",
+      "initiative": "11",
+      "cardName": "Holy Death Grenade",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "5",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "2",
+      "cardText": "Place a Grenade token into a space in radius. End of turn: Up to 2 enemy heroes adjacent to that token discard a card, or are defeated. Remove the Grenade token.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "B3B",
+      "initiative": "11",
+      "cardName": "Minefield",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "5",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Place 3 Mine tokens, 2 blasts and 1 dud, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "G1",
+      "initiative": "2",
+      "cardName": "Poof!",
+      "tier": "I",
+      "color": "Green",
+      "movement": "3",
+      "actionType": "Defense - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Swap with a Smoke bomb token in range; if you do, block the attack.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "G2A",
+      "initiative": "2",
+      "cardName": "Inner Strength",
+      "tier": "II",
+      "color": "Green",
+      "defense": "2",
+      "movement": "3",
+      "actionType": "Skill",
+      "cardText": "This round: Double your item bonuses.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "G2B",
+      "initiative": "2",
+      "cardName": "Vanish",
+      "tier": "II",
+      "color": "Green",
+      "movement": "3",
+      "actionType": "Defense - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Swap with a Smoke bomb token in range; if you do, block the attack.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "G3A",
+      "initiative": "1",
+      "cardName": "Perfect Self",
+      "tier": "III",
+      "color": "Green",
+      "defense": "3",
+      "movement": "3",
+      "actionType": "Skill",
+      "cardText": "Choose one, or both \u2014\n\u2022 This round: Double your item bonuses.\n\u2022 Take a Tier II card from your deck and add it to your dashboard as a permanent item.",
+      "itemIcon": "Range"
+    },
+    {
+      "id": "G3B",
+      "initiative": "1",
+      "cardName": "Ruse",
+      "tier": "III",
+      "color": "Green",
+      "movement": "3",
+      "actionType": "Defense - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Swap with a Smoke bomb in range; if you do, block the attack. You may place the Smoke bomb into a space in range.",
       "itemIcon": "Radius"
     }
   ],
@@ -2989,7 +3236,7 @@
       "actionType": "Attack",
       "rangeRadius": "4",
       "cardText": "Target a unit adjacent to you.\nAfter the attack: Choose up to three times \u2014\n\u2022 Move a Zombie token in radius 1 space.\n\u2022 Another enemy hero in radius, adjacent to a Zombie token, discards a card, if able; each enemy hero can only be targeted once.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3A",
@@ -3026,7 +3273,7 @@
       "itemIcon": "Defense"
     },
     {
-      "id": "B3B",
+      "id": "B2A",
       "initiative": "9",
       "cardName": "Morbid Mosh",
       "tier": "II",
@@ -3115,7 +3362,7 @@
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
       "cardText": "You may move a unit in range 1 space to a space adjacent to terrain, or a Rock token.\nMay repeat once.",
-      "itemIcon": "Range"
+      "itemIcon": "Radius"
     },
     {
       "id": "G3B",
@@ -3242,7 +3489,7 @@
       "actionType": "Skill",
       "rangeRadius": "4",
       "cardText": "An enemy hero in radius adjacent to terrain, or to a Rock token, discards a card, or is defeated.\nMay repeat once on a different target.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "R3B",
@@ -3261,7 +3508,7 @@
       "id": "D",
       "initiative": "11",
       "cardName": "Fissure",
-      "tier": "H",
+      "tier": "Basic",
       "color": "Gold",
       "defense": "3",
       "movement": "1",
@@ -3418,7 +3665,7 @@
       "actionType": "Attack - Ranged",
       "rangeRadius": "5",
       "cardText": "Choose one \u2014\n\u2022 Before the attack: Move an Illusion token in range up to 2 spaces to a space adjacent to an enemy hero in range. Target that hero.\n\u2022 Target a unit adjacent to you.",
-      "itemIcon": "Eye"
+      "itemIcon": "Radius"
     },
     {
       "id": "B2B",
@@ -3634,7 +3881,7 @@
       "attack": "5",
       "actionType": "Attack",
       "cardText": "Target a unit adjacent to you.\nAfter the attack: You may remove one or more of you in play, including all of you.\n(If all are removed, you are not defeated. Respawn as normal.)",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "DH",
@@ -3727,7 +3974,7 @@
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
       "cardText": "Swap with a friendly hero in range.\nMove another one of you up to 2 spaces.",
-      "itemIcon": "Radius"
+      "itemIcon": "Attack"
     },
     {
       "id": "S",
@@ -3868,7 +4115,7 @@
       "actionType": "Attack",
       "rangeRadius": "3",
       "cardText": "Target a unit adjacent to you. After the attack:\nA friendly hero in radius gains 1 coin.\nMay repeat once on a different target.",
-      "itemIcon": "Radius"
+      "itemIcon": "Attack"
     },
     {
       "id": "R3B",
@@ -4260,7 +4507,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Move a friendly minion in radius 1 space, to a\nspace in radius. May repeat up to two times.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     }
   ],
   "Silverarrow": [
@@ -4578,7 +4825,7 @@
       "actionType": "Attack - Ranged",
       "rangeRadius": "3",
       "cardText": "Target a unit at maximum range.\nAfter the attack: If a rune is active:\n[Horn]: Move up to 2 spaces.\n[Axe]: An enemy hero who was adjacent to the target discards a card, or is defeated.",
-      "itemIcon": "Radius"
+      "itemIcon": "Defense"
     },
     {
       "id": "R3A",
@@ -4613,6 +4860,7 @@
       "cardName": "Oath of Endurance",
       "tier": "I",
       "color": "Green",
+      "defense": "!",
       "movement": "2",
       "actionType": "Defense",
       "cardText": "If a rune is active:\n[Horn]: Block a basic attack.\n[Axe]: Block a non-ranged attack.\nThis Turn: You are immune to enemy actions."
@@ -4623,6 +4871,7 @@
       "cardName": "Oath of Fortitude",
       "tier": "II",
       "color": "Green",
+      "defense": "!",
       "movement": "2",
       "actionType": "Defense",
       "cardText": "If a rune is active:\n[Horn]: Block a basic attack;\n[Axe]: Block a non-ranged attack;\n[Wings]: Block a ranged attack;\nThis Turn: You are immune to enemy actions.",
@@ -4647,6 +4896,7 @@
       "cardName": "Oath of Perseverance",
       "tier": "III",
       "color": "Green",
+      "defense": "!",
       "movement": "2",
       "actionType": "Defense",
       "cardText": "Choose one active rune:\n[Horn]: Block a basic attack;\n[Axe]: Block a non-ranged attack;\n[Wings]: Block a ranged attack;\n[Anvil]: Block a non-basic attack;\nThis Turn: You are immune to enemy actions.",
@@ -4663,7 +4913,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Choose one active rune; depending on that rune, an enemy hero in radius:\n[Horn]: Discards a green card, if able.\n[Axe]: Discards a silver card, if able.\n[Anvil]: Discards a blue card, if able.\n[Wings]: Discards a gold card, if able.",
-      "itemIcon": "Radius"
+      "itemIcon": "Attack"
     },
     {
       "id": "B1",
@@ -4711,7 +4961,7 @@
       "movement": "3",
       "actionType": "Movement",
       "cardText": "If a rune is active:\n[Wings]: This turn: You may ignore obstacles.\n[Anvil]: This turn: You are immune to enemy actions.\n[Horn]: Gain +2 [Boot] Movement.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -4907,7 +5157,7 @@
       "actionType": "Skill",
       "rangeRadius": "4",
       "cardText": "An enemy hero in radius who is not adjacent to terrain discards a card, or is defeated.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "DH",
@@ -4977,56 +5227,56 @@
   "Takahide": [
     {
       "id": "D1",
-      "cardName": "Sting Like a Bee",
-      "color": "Gold",
-      "tier": "Basic",
       "initiative": "7",
+      "cardName": "Sting Like a Bee",
+      "tier": "Basic",
+      "color": "Gold",
+      "defense": "1",
       "movement": "1",
       "attack": "5",
-      "defense": "1",
       "actionType": "Basic Attack - Ranged",
       "rangeRadius": "3",
       "cardText": "Target a unit at maximum range. After the attack: Swap this card with a different gold card in your deck. ( This card starts the game in your deck. )"
     },
     {
       "id": "D2",
-      "cardName": "Float Like a Butterfly",
-      "color": "Gold",
-      "tier": "Basic",
       "initiative": "8",
-      "movement": "5",
+      "cardName": "Float Like a Butterfly",
+      "tier": "Basic",
+      "color": "Gold",
       "defense": "8",
+      "movement": "5",
       "actionType": "Basic Movement",
       "cardText": "Swap this card with a different gold card in your deck. ( This card starts the game in your hand. )"
     },
     {
       "id": "D3",
-      "cardName": "Strike Like a Tiger",
-      "color": "Gold",
-      "tier": "Basic",
       "initiative": "9",
+      "cardName": "Strike Like a Tiger",
+      "tier": "Basic",
+      "color": "Gold",
+      "defense": "3",
       "movement": "3",
       "attack": "7",
-      "defense": "3",
       "actionType": "Basic Attack",
       "cardText": "Target a unit adjacent to you. After the attack: Swap this card with a different gold card in your deck. ( This card starts the game in your deck. )"
     },
     {
       "id": "S",
-      "cardName": "Bushido",
-      "color": "Silver",
-      "tier": "Basic",
       "initiative": "5",
+      "cardName": "Bushido",
+      "tier": "Basic",
+      "color": "Silver",
       "defense": "6",
       "actionType": "Basic Skill",
       "cardText": "Swap your gold card with a different gold card in your deck; if you swap a resolved or discarded card this way, place the new card facedown."
     },
     {
       "id": "SH",
-      "cardName": "Shameful Display",
-      "color": "Silver",
-      "tier": "H",
       "initiative": "5",
+      "cardName": "Shameful Display",
+      "tier": "H",
+      "color": "Silver",
       "defense": "!",
       "actionType": "Basic Defense",
       "cardText": "( You are defeated. )"
@@ -5034,205 +5284,206 @@
     {
       "id": "P4",
       "cardName": "Ready For War",
-      "color": "Purple",
       "tier": "IV",
-      "rangeRadius": "Ultimate",
+      "color": "Purple",
+      "actionType": "Ultimate",
       "cardText": "Return your silver card to your deck and take two gold cards from your deck into your hand.\n( You now have a total hand size of 6 cards. )"
     },
     {
       "id": "G1",
-      "cardName": "Come To Aid",
-      "color": "Green",
-      "tier": "I",
       "initiative": "4",
-      "movement": "2",
+      "cardName": "Come To Aid",
+      "tier": "I",
+      "color": "Green",
       "defense": "3",
+      "movement": "2",
       "actionType": "Skill - Ranged",
       "rangeRadius": "3",
       "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, you may move up to 3 spaces."
     },
     {
       "id": "G2A",
-      "cardName": "Bring The Relief",
-      "color": "Green",
-      "tier": "II",
       "initiative": "3",
-      "movement": "2",
+      "cardName": "Bring The Relief",
+      "tier": "II",
+      "color": "Green",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
-      "itemIcon": "Attack",
-      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, you may move up to 4 spaces."
+      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, you may move up to 4 spaces.",
+      "itemIcon": "Attack"
     },
     {
       "id": "G2B",
-      "cardName": "Pledge of Allegiance",
-      "color": "Green",
-      "tier": "II",
       "initiative": "3",
-      "movement": "2",
+      "cardName": "Pledge of Allegiance",
+      "tier": "II",
+      "color": "Green",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
-      "itemIcon": "Defense",
-      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, both you and that hero gain 1 coin and you may retrieve a discarded card."
+      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, both you and that hero gain 1 coin and you may retrieve a discarded card.",
+      "itemIcon": "Defense"
     },
     {
       "id": "G3A",
-      "cardName": "Commit Reserves",
-      "color": "Green",
-      "tier": "III",
       "initiative": "3",
-      "movement": "2",
+      "cardName": "Commit Reserves",
+      "tier": "III",
+      "color": "Green",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
-      "itemIcon": "Radius",
-      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, you may move up to 4 spaces, ignoring obstacles."
+      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, you may move up to 4 spaces, ignoring obstacles.",
+      "itemIcon": "Radius"
     },
     {
       "id": "G3B",
-      "cardName": "Loyal Retainer",
-      "color": "Green",
-      "tier": "III",
       "initiative": "3",
-      "movement": "2",
+      "cardName": "Loyal Retainer",
+      "tier": "III",
+      "color": "Green",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill - Ranged",
       "rangeRadius": "4",
-      "itemIcon": "Defense",
-      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, both you and that hero gain 2 coins and you may retrieve a discarded card."
+      "cardText": "A friendly hero in range may discard a card. If that hero has a card in the discard, both you and that hero gain 2 coins and you may retrieve a discarded card.",
+      "itemIcon": "Defense"
     },
     {
       "id": "B1",
-      "cardName": "Proven Warrior",
-      "color": "Blue",
-      "tier": "I",
       "initiative": "9",
-      "movement": "2",
+      "cardName": "Proven Warrior",
+      "tier": "I",
+      "color": "Blue",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Choose a card in the discard of a friendly hero in radius. An enemy hero in radius discards a card of the same color, if able."
     },
     {
       "id": "B2A",
-      "cardName": "Chosen Champion",
-      "color": "Blue",
-      "tier": "II",
       "initiative": "10",
-      "movement": "2",
+      "cardName": "Chosen Champion",
+      "tier": "II",
+      "color": "Blue",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "4",
-      "itemIcon": "Attack",
-      "cardText": "Choose a card in the discard of a friendly hero in radius. An enemy hero in radius discards a card of the same color, if able."
+      "cardText": "Choose a card in the discard of a friendly hero in radius. An enemy hero in radius discards a card of the same color, if able.",
+      "itemIcon": "Attack"
     },
     {
       "id": "B2B",
-      "cardName": "Calculated Risk",
-      "color": "Blue",
-      "tier": "II",
       "initiative": "10",
-      "movement": "2",
+      "cardName": "Calculated Risk",
+      "tier": "II",
+      "color": "Blue",
       "defense": "4",
+      "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "4",
-      "itemIcon": "Initiative",
-      "cardText": "A friendly hero in radius may discard an attack card. If that hero has a card in the discard, that hero may move up to 2 spaces."
+      "cardText": "A friendly hero in radius may discard an attack card. If that hero has a card in the discard, that hero may move up to 2 spaces.",
+      "itemIcon": "Initiative"
     },
     {
       "id": "B3A",
-      "cardName": "The Right Hand",
-      "color": "Blue",
-      "tier": "III",
       "initiative": "10",
-      "movement": "2",
+      "cardName": "The Right Hand",
+      "tier": "III",
+      "color": "Blue",
       "defense": "5",
+      "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "4",
-      "cardText": "Choose a card in the discard of a friendly hero in radius. Up to two enemy heroes in radius discard a card of the same color, if able."
+      "cardText": "Choose a card in the discard of a friendly hero in radius. Up to two enemy heroes in radius discard a card of the same color, if able.",
+      "itemIcon": "Attack"
     },
     {
       "id": "B3B",
-      "cardName": "Tactical Gambit",
-      "color": "Blue",
-      "tier": "III",
       "initiative": "10",
-      "movement": "2",
+      "cardName": "Tactical Gambit",
+      "tier": "III",
+      "color": "Blue",
       "defense": "5",
+      "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "4",
-      "itemIcon": "Initiative",
-      "cardText": "A friendly hero in radius may discard an attack card. If that hero has a card in the discard, that hero may move up to 2 spaces, ignoring obstacles."
+      "cardText": "A friendly hero in radius may discard an attack card. If that hero has a card in the discard, that hero may move up to 2 spaces, ignoring obstacles.",
+      "itemIcon": "Initiative"
     },
     {
       "id": "R1",
-      "cardName": "Set An Example",
-      "color": "Red",
-      "tier": "I",
       "initiative": "11",
+      "cardName": "Set An Example",
+      "tier": "I",
+      "color": "Red",
+      "defense": "1",
       "movement": "1",
       "attack": "2",
-      "defense": "1",
       "actionType": "Attack",
       "rangeRadius": "3",
       "cardText": "Target a unit adjacent to you. After the attack: A friendly hero in radius may swap their unresolved card with a card in their hand."
     },
     {
       "id": "R2A",
-      "cardName": "Lead From The Front",
-      "color": "Red",
-      "tier": "II",
       "initiative": "11",
+      "cardName": "Lead From The Front",
+      "tier": "II",
+      "color": "Red",
+      "defense": "2",
       "movement": "1",
       "attack": "3",
-      "defense": "2",
       "actionType": "Attack",
       "rangeRadius": "4",
-      "itemIcon": "Initiative",
-      "cardText": "Target a unit adjacent to you. After the attack: A friendly hero in radius may swap their unresolved card with a card in their hand."
+      "cardText": "Target a unit adjacent to you. After the attack: A friendly hero in radius may swap their unresolved card with a card in their hand.",
+      "itemIcon": "Initiative"
     },
     {
       "id": "R2B",
-      "cardName": "Spinning Blade",
-      "color": "Red",
-      "tier": "II",
       "initiative": "11",
+      "cardName": "Spinning Blade",
+      "tier": "II",
+      "color": "Red",
+      "defense": "2",
       "movement": "1",
       "attack": "3",
-      "defense": "2",
       "actionType": "Attack",
-      "itemIcon": "Defense",
-      "cardText": "Target a unit adjacent to you. After the attack: This turn: Empty spaces adjacent to you count as obstacles for enemy units."
+      "cardText": "Target a unit adjacent to you. After the attack: This turn: Empty spaces adjacent to you count as obstacles for enemy units.",
+      "itemIcon": "Defense"
     },
     {
       "id": "R3A",
-      "cardName": "Hold My Sak\u00e9",
-      "color": "Red",
-      "tier": "III",
       "initiative": "12",
+      "cardName": "Hold My Sak\u00e9",
+      "tier": "III",
+      "color": "Red",
+      "defense": "2",
       "movement": "1",
       "attack": "3",
-      "defense": "2",
       "actionType": "Attack",
       "rangeRadius": "4",
-      "itemIcon": "Movement",
-      "cardText": "Target a unit adjacent to you. After the attack: A friendly hero in radius may swap their unresolved card with a card in their hand, or in their discard."
+      "cardText": "Target a unit adjacent to you. After the attack: A friendly hero in radius may swap their unresolved card with a card in their hand, or in their discard.",
+      "itemIcon": "Movement"
     },
     {
       "id": "R3B",
-      "cardName": "Blade Helix",
-      "color": "Red",
-      "tier": "III",
       "initiative": "12",
+      "cardName": "Blade Helix",
+      "tier": "III",
+      "color": "Red",
+      "defense": "2",
       "movement": "1",
       "attack": "3",
-      "defense": "2",
       "actionType": "Attack",
       "rangeRadius": "1",
-      "itemIcon": "Radius",
-      "cardText": "Target a unit adjacent to you. After the attack: This turn: Empty spaces in radius count as obstacles for enemy units."
+      "cardText": "Target a unit adjacent to you. After the attack: This turn: Empty spaces in radius count as obstacles for enemy units.",
+      "itemIcon": "Range"
     }
   ],
   "Tali": [
@@ -5295,7 +5546,7 @@
       "actionType": "Attack - Ranged",
       "rangeRadius": "2",
       "cardText": "Choose one \u2014\n\u2022 If this card is not in the discard, target a unit in range.\n\u2022 Target a hero adjacent to you.",
-      "itemIcon": "Radius"
+      "itemIcon": "Defense"
     },
     {
       "id": "B2A",
@@ -5359,7 +5610,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Place up to 2 Ice tokens in radius.\nEnemy heroes have -1 Initiative for every Ice token they are adjacent to.",
-      "itemIcon": "Radius"
+      "itemIcon": "Initiative"
     },
     {
       "id": "B3A",
@@ -5385,7 +5636,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Place up to 3 Ice tokens in radius.\nEnemy heroes have -1 Initiative for every Ice token they are adjacent to.",
-      "itemIcon": "Attack"
+      "itemIcon": "Initiative"
     },
     {
       "id": "R3A",
@@ -5447,7 +5698,7 @@
       "actionType": "Skill - Ranged",
       "rangeRadius": "2",
       "cardText": "Place a Totem token in range.\nIf a friendly melee minion adjacent to a Totem would be defeated, remove the Totem instead.",
-      "itemIcon": "Movement"
+      "itemIcon": "Attack"
     },
     {
       "id": "B3B",
@@ -5460,7 +5711,7 @@
       "actionType": "Skill",
       "rangeRadius": "4",
       "cardText": "Up to 1 friendly hero in radius may retrieve a discarded card. If \"Warrior Spirit\" is in the discard, you may retrieve a discarded card.",
-      "itemIcon": "Initiative"
+      "itemIcon": "Range"
     },
     {
       "id": "G3B",
@@ -5534,7 +5785,7 @@
       "movement": "3",
       "actionType": "Defense",
       "cardText": "Block a non-ranged attack. The attacker discards a card, or is defeated.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "D",
@@ -5833,7 +6084,7 @@
       "actionType": "Skill",
       "rangeRadius": "3",
       "cardText": "Up to two enemy heroes in radius of the Turret discard a card, or are defeated.\nRemove the Turret.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -5991,7 +6242,7 @@
       "movement": "1",
       "actionType": "Movement",
       "cardText": "If enraged, after movement, you may swap with a unit or a token adjacent to you; if you do, move up to 2 additional spaces. This round: You are enraged.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -6022,7 +6273,7 @@
       "initiative": "7",
       "cardName": "Angry Roar",
       "tier": "Basic",
-      "color": "Gold",
+      "color": "Silver",
       "defense": "4",
       "actionType": "Basic Skill",
       "cardText": "If enraged, perform the primary action on one of your active cards with an active effect. This round: You are enraged."
@@ -6284,7 +6535,8 @@
       "cardName": "Stop Projectiles",
       "tier": "I",
       "color": "Green",
-      "defense": "2",
+      "defense": "!",
+      "movement": "2",
       "actionType": "Defense - Ranged",
       "cardText": "Block a ranged attack."
     },
@@ -6324,7 +6576,7 @@
       "movement": "3",
       "actionType": "Skill",
       "cardText": "Push up to 2 enemy units adjacent to you 3 or 4 spaces; if a pushed hero is stopped by an obstacle, that hero discards a card, if able.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "G3B",
@@ -6409,12 +6661,256 @@
       "cardName": "Reflect Projectiles",
       "tier": "III",
       "color": "Green",
-      "defense": "2",
+      "defense": "!",
       "movement": "2",
       "actionType": "Defense - Ranged",
       "rangeRadius": "3",
       "cardText": "Block a ranged attack; if you do, an enemy hero in range discards a card, if able.",
       "itemIcon": "Radius"
+    }
+  ],
+  "Whisper": [
+    {
+      "id": "D",
+      "initiative": "12",
+      "cardName": "Swift Justice",
+      "tier": "Basic",
+      "color": "Gold",
+      "defense": "2",
+      "movement": "1",
+      "attack": "2",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Choose one \u2014 * Target a hero in range with an empty discard. After the attack: If able, that hero performs a movement action on the card they defended with, moving full distance in a straight line * Target a unit adjacent to you."
+    },
+    {
+      "id": "DH",
+      "initiative": "11",
+      "cardName": "Vile Accusation",
+      "tier": "H",
+      "color": "Gold",
+      "defense": "1",
+      "movement": "1",
+      "attack": "1",
+      "actionType": "Basic Attack - Ranged",
+      "rangeRadius": "2",
+      "cardText": "Choose one \u2014 * Target a hero in range with an empty discard. After the attack: If able, that hero performs a movement action on the card they defended with, moving full distance in a straight line * Target a hero adjacent to you."
+    },
+    {
+      "id": "S",
+      "initiative": "13",
+      "cardName": "Death Stalker",
+      "tier": "Basic",
+      "color": "Silver",
+      "defense": "2",
+      "actionType": "Basic Skill",
+      "rangeRadius": "3",
+      "cardText": "If an enemy hero in radius has a card in the discard, choose one \u2014 * This turn: You are immune to enemy actions. * You may retrieve a discarded card."
+    },
+    {
+      "id": "R1",
+      "initiative": "9",
+      "cardName": "Crimson Trail",
+      "tier": "I",
+      "color": "Red",
+      "defense": "4",
+      "movement": "4",
+      "attack": "3",
+      "actionType": "Attack",
+      "rangeRadius": "2",
+      "cardText": "Before the attack: You may move up to 1 space if there is an empty minion spawn point in radius in the battle zone. Target a unit adjacent to you."
+    },
+    {
+      "id": "G1",
+      "initiative": "3",
+      "cardName": "Shadow Step",
+      "tier": "I",
+      "color": "Green",
+      "defense": "3",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "3",
+      "cardText": "Place yourself into an empty minion spawn point in range in the battle zone."
+    },
+    {
+      "id": "B1",
+      "initiative": "10",
+      "cardName": "Seeds of Fear",
+      "tier": "I",
+      "color": "Blue",
+      "defense": "5",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "2",
+      "cardText": "Target an enemy unit in radius occupying a spawn point. Move that unit 1 space."
+    },
+    {
+      "id": "G2A",
+      "initiative": "2",
+      "cardName": "Shadow Walk",
+      "tier": "II",
+      "color": "Green",
+      "defense": "3",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Place yourself into an empty minion spawn point in range in the battle zone.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "G2B",
+      "initiative": "2",
+      "cardName": "Cruel Twist",
+      "tier": "II",
+      "color": "Green",
+      "defense": "3",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Swap with a unit adjacent to you, or with an enemy hero in range with a card in the discard. Move up to 2 spaces.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "B2A",
+      "initiative": "10",
+      "cardName": "Sprouts of Panic",
+      "tier": "II",
+      "color": "Blue",
+      "defense": "5",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Target an enemy unit in radius occupying a spawn point. Move that unit up to 2 spaces.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "B2B",
+      "initiative": "10",
+      "cardName": "Lesser Evil",
+      "tier": "II",
+      "color": "Blue",
+      "defense": "5",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "3",
+      "cardText": "An enemy hero in range chooses one \u2014 * That hero discards a card, if able. * You may defeat a minion adjacent to you.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "R2A",
+      "initiative": "9",
+      "cardName": "Sanguine Path",
+      "tier": "II",
+      "color": "Red",
+      "defense": "4",
+      "movement": "4",
+      "attack": "3",
+      "actionType": "Attack",
+      "rangeRadius": "2",
+      "cardText": "Before the attack: You may move up to 1 space for every empty minion spawn point in radius in the battle zone, up to a maximum of 2 spaces. Target a unit adjacent to you.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "R2B",
+      "initiative": "9",
+      "cardName": "Blood Fury",
+      "tier": "II",
+      "color": "Red",
+      "defense": "6",
+      "movement": "4",
+      "attack": "6",
+      "actionType": "Attack",
+      "rangeRadius": "5",
+      "cardText": "Target a unit adjacent to you. After the attack: If an enemy hero in radius has a card in the discard, may repeat once on a different target.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "G3A",
+      "initiative": "2",
+      "cardName": "Creeping Shadow",
+      "tier": "III",
+      "color": "Green",
+      "defense": "4",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Place yourself into an empty minion spawn point in range in the battle zone, or into a space in range adjacent to such a spawn point.",
+      "itemIcon": "Radius"
+    },
+    {
+      "id": "G3B",
+      "initiative": "2",
+      "cardName": "Sealed Fate",
+      "tier": "III",
+      "color": "Green",
+      "defense": "4",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "4",
+      "cardText": "Swap with a unit adjacent to you, or with an enemy hero in range with a card in the discard. Move up to 3 spaces.",
+      "itemIcon": "Defense"
+    },
+    {
+      "id": "R3A",
+      "initiative": "10",
+      "cardName": "Blood Pilgrimage",
+      "tier": "III",
+      "color": "Red",
+      "defense": "5",
+      "movement": "4",
+      "attack": "4",
+      "actionType": "Attack",
+      "rangeRadius": "2",
+      "cardText": "Before the attack: You may move up to 1 space for every empty minion spawn point in radius in the battle zone, up to a maximum of 3 spaces. Target a unit adjacent to you.",
+      "itemIcon": "Movement"
+    },
+    {
+      "id": "R3B",
+      "initiative": "10",
+      "cardName": "Blood Frenzy",
+      "tier": "III",
+      "color": "Red",
+      "defense": "7",
+      "movement": "4",
+      "attack": "7",
+      "actionType": "Attack",
+      "rangeRadius": "5",
+      "cardText": "Target a unit adjacent to you. After the attack: If an enemy hero in radius has a card in the discard, repeat up to 5 times on different targets.",
+      "itemIcon": "Range"
+    },
+    {
+      "id": "B3A",
+      "initiative": "11",
+      "cardName": "Blooming Nightmare",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "6",
+      "movement": "2",
+      "actionType": "Skill",
+      "rangeRadius": "3",
+      "cardText": "Target an enemy unit in radius occupying a spawn point. Move that unit up to 3 spaces.",
+      "itemIcon": "Initiative"
+    },
+    {
+      "id": "B3B",
+      "initiative": "11",
+      "cardName": "Greater Good",
+      "tier": "III",
+      "color": "Blue",
+      "defense": "6",
+      "movement": "2",
+      "actionType": "Skill - Ranged",
+      "rangeRadius": "3",
+      "cardText": "An enemy hero in range chooses one \u2014 * That hero discards a card, or is defeated. * You may defeat up to 3 minions adjacent to you.",
+      "itemIcon": "Attack"
+    },
+    {
+      "id": "P4",
+      "cardName": "Grim Reaper",
+      "tier": "IV",
+      "color": "Purple",
+      "actionType": "Ultimate",
+      "cardText": "When performing basic actions, you may choose one or both."
     }
   ],
   "Widget": [
@@ -6426,7 +6922,7 @@
       "color": "Green",
       "defense": "1",
       "movement": "2",
-      "actionType": "Skill - Range",
+      "actionType": "Skill - Ranged",
       "rangeRadius": "2",
       "cardText": "An enemy hero in range of Pyro and in a straight line from Pyro discards a card, if able."
     },
@@ -6477,7 +6973,7 @@
       "actionType": "Attack",
       "rangeRadius": "3",
       "cardText": "Before the attack: You may swap with Pyro in radius. Target a unit adjacent to you.\nAfter the attack: You may swap with Pyro in radius.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "R2B",
@@ -6749,7 +7245,7 @@
       "actionType": "Skill",
       "rangeRadius": "4",
       "cardText": "Remove a [Tree] Tree token in radius.\nChoose one or both \u2014\n\u2022 You may retrieve a discarded card.\n\u2022 A friendly hero in radius may retrieve a discarded card.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "B3B",
@@ -6824,7 +7320,8 @@
       "movement": "2",
       "actionType": "Skill",
       "rangeRadius": "2",
-      "cardText": "Choose up to two times \u2014\n\u2022 Swap with a [Tree] Tree token in radius.\n\u2022 Swap a friendly unit in radius with a Tree token in radius."
+      "cardText": "Choose up to two times \u2014\n\u2022 Swap with a [Tree] Tree token in radius.\n\u2022 Swap a friendly unit in radius with a Tree token in radius.",
+      "itemIcon": "Defense"
     },
     {
       "id": "R1",
@@ -6889,7 +7386,7 @@
       "movement": "4",
       "actionType": "Movement",
       "cardText": "If you move in a straight line: You may ignore obstacles; each enemy hero you moved through discards a card, or is defeated; defeat up to two minions you moved through.",
-      "itemIcon": "Movement"
+      "itemIcon": "Radius"
     }
   ],
   "Xargatha": [
@@ -7111,7 +7608,7 @@
       "movement": "3",
       "actionType": "Skill",
       "cardText": "If you are adjacent to an enemy unit, you may retrieve a discarded card.",
-      "itemIcon": "Radius"
+      "itemIcon": "Range"
     },
     {
       "id": "G2A",
