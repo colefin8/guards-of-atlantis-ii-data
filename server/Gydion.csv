@@ -5,7 +5,7 @@ G2B,4,Lesser Conjuration,II,Green,3,2,,Skill,,"Choose and cast one spell in the 
 • ""Find Familiar""
 • ""Dimension Door""
 ( Summon a familiar to assist you. Travel to a faraway place. )",Attack
-S1,13,Prepare Spells,Basic,Silver,2,,,Basic Skill,,"Add all spell cards to the spellbook. Only Gydion can look at the cards in the spellbook.
+S,13,Prepare Spells,Basic,Silver,2,,,Basic Skill,,"Add all spell cards to the spellbook. Only Gydion can look at the cards in the spellbook.
 As each spell is cast, remove it from the spellbook faceup. The action on the spell card is performed by the hero casting the spell.",
 B2A,10,Lesser Enchantment,II,Blue,4,2,,Skill,,"Choose and cast one spell in the spellbook —
 • ""Suggestion""
@@ -19,7 +19,7 @@ B2B,10,Lesser Transmutation,II,Blue,4,2,,Skill,,"Choose and cast one spell in th
 • ""Midas Touch""
 • ""Disintegrate""
 ( Create gold. Turn objects and lesser creatures into dust. )",Attack
-D1,11,Cantrip,Basic,Gold,1,,,Basic Skill,,"Choose and cast one spell in the spellbook —
+D,11,Cantrip,Basic,Gold,1,,,Basic Skill,,"Choose and cast one spell in the spellbook —
 • ""Shocking Grasp"" ( To repel a foe! )
 • ""Magic Missile"" ( To blast at range! )
 • ""Expeditious Retreat"" ( To dart a great distance! )",
@@ -44,7 +44,7 @@ B3A,10,Greater Enchantment,III,Blue,4,2,,Skill,,"Choose and cast one spell in th
 • ""Suggestion""
 • ""Dominate Person""
 • ""Power Word Kill""
-( Command a weakened foe within earshot to perish instantly. )",Radius
+( Command a weakened foe within earshot to perish instantly. )",Range
 R3A,8,Greater Evocation,III,Red,7,3,,Skill,,"Choose and cast one spell in the spellbook —
 • ""Burning Hands""
 • ""Fireball""

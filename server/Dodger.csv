@@ -25,10 +25,10 @@ B3B,11,Enfeeblement,III,Blue,4,3,,Skill,4,"This turn: Enemy heroes in radius hav
 B3A,11,Aegis of Doom,III,Blue,4+,3,,Defense,2,"+4 Defense if there are 2 or more empty spawn points in radius in the battle zone.",Initiative
 G1,3,Dark Ritual,I,Green,2,2,,Skill,3,"If there are 2 or more empty spawn points in radius in the battle zone, gain 1 coin.",
 G2B,3,Necromancy,II,Green,2,2,,Skill,,"Respawn a friendly minion in an empty friendly spawn point adjacent to you in the battle zone.",Attack
-P,,Tide of Darkness,IV,Purple,,,,Ultimate,,"While you are performing an action, all spaces count as if they were in the battle zone and had a friendly minion spawn point.",
+P4,,Tide of Darkness,IV,Purple,,,,Ultimate,,"While you are performing an action, all spaces count as if they were in the battle zone and had a friendly minion spawn point.",
 DH,11,Rusty Razor,H,Gold,1,1,1,Basic Attack - Ranged,2,"Choose one —
 • Target a hero adjacent to you.
 • If you are adjacent to an empty spawn point in the battle zone, target a hero in range.",
-G3B,2,Necromastery,III,Green,3,2,,Skill,1,"Respawn a friendly minion in an empty friendly spawn point in radius in the battle zone.",Radius
+G3B,2,Necromastery,III,Green,3,2,,Skill,1,"Respawn a friendly minion in an empty friendly spawn point in radius in the battle zone.",Range
 G3A,2,Darkest Ritual,III,Green,3,2,,Skill,3,"If there are 2 or more empty spawn points in radius in the battle zone, gain 2 coins. If you have your Ultimate, gain an Attack item.
 ( Use any spare card from the box with the corresponding icon. )",Defense

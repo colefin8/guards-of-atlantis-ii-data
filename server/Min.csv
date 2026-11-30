@@ -1,20 +1,28 @@
 ID,Initiative,Card Name,Tier,Color,Defense,Movement,Attack,Action Type,Range/Radius,Card Text,Item Icon
-R2A,7,Bullrush,II,Red,8,3,6,Attack,,"Before the attack: Move 2 or 3 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",Initiative
-S,12,Bulwark,Basic,Silver,4,,,Basic Skill,4,"You may retrieve a discarded card. This turn: You and friendly units in radius cannot be moved, pushed, swapped or placed by enemy heroes.",
-R1,7,Mad Dash,I,Red,7,3,6,Attack,,"Before the attack: Move 2 spaces in a straight line to a space adjacent to an enemy unit, then target that unit. (If you cannot make this move, you cannot attack.)",
-G1,6,Shield,I,Green,4,2,,Skill,1,"This round: When any friendly minion in radius is defeated you may discard a silver card. If you do, the minion is not removed. (The enemy hero still gains the coins for defeating the minion.)",
-D,11,Onslaught,Basic,Gold,3,1,4,Basic Attack,,"Target a unit adjacent to you. After the attack: Move into the space it occupied, if able.",
-G2B,5,War Drummer,II,Green,5,2,,Skill - Ranged,4,"A friendly hero in range gains 1 coin; if any hero was defeated this round, that friendly hero gains 3 coins instead.",Defense
-R2B,7,Throwing Axe,II,Red,7,4,3,Attack - Ranged,2,"Choose one — * Target a unit adjacent to you. * You may discard a card; if you do, target a unit in range.",Defense
-B2B,9,Shield Bash,II,Blue,6,2,,Skill,,"An enemy hero adjacent to you who has played an attack card this turn discards a card, if able.",Attack
-B2A,9,Mighty Punch,II,Blue,6,2,,Skill,,You may move 1 space. Push an enemy unit or a token adjacent to you up to 2 spaces.,Initiative
-B1,8,Brutal Jab,I,Blue,5,2,,Skill,,You may move 1 space. Push an enemy unit or a token adjacent to you up to 1 space.,
-B3A,9,Savage Kick,III,Blue,6,2,,Skill,,Move up to 2 spaces. Push an enemy unit or a token adjacent to you up to 2 spaces.,Initiative
-B3B,9,Counterattack,III,Blue,6,2,,Skill,,"An enemy hero adjacent to you who has played an attack card this turn discards a card, or is defeated.",Radius
-G3A,5,Fortify,III,Green,5,2,,Skill,2,"This round: When any friendly minion in radius is defeated you may discard a basic card. If you do, the minion is not removed.",Attack
-G2A,5,Bolster,II,Green,5,2,,Skill,2,"This round: When any friendly minion in radius is defeated you may discard a silver card. If you do, the minion is not removed.",Attack
-G3B,5,Master Skald,III,Green,5,2,,Skill - Ranged,4,"A friendly hero in range gains 2 coins; if any hero was defeated this round, that friendly hero gains 4 coins instead.",Defense
-P,,One Man Army,IV,Purple,,,,Ultimate,,"During minion battle you count as a heavy minion; if you would be removed, lose the push instead.",
-R3A,8,Furious Charge,III,Red,8,3,7,Attack,,"Before the attack: Move 2, 3, or 4 spaces in a straight line to a space adjacent to an enemy unit, then target that unit.",Movement
-DH,10,Leap Forward,H,Gold,3,1,3,Basic Attack,,"Target a hero adjacent to you. After the attack: Move into the space it occupied, if able.",
-R3B,8,Throwing Spear,III,Red,8,7,4,Attack - Ranged,2,"Choose one — * Target a unit adjacent to you. * You may discard a card. If you have a card in the discard, target a unit in range.",Radius
+D,13,Fast as Lightning,Basic,Gold,1,1,2,Basic Attack - Ranged,1,"Target a unit in range. After the attack: Apply the ""After the attack"" text of your resolved or discarded red card.
+( If it has radius, use that card's value. )",
+DH,12,Chop Down,H,Gold,1,1,1,Basic Attack - Ranged,1,"Target a hero adjacent to you. After the attack: Apply the ""After the attack"" text of your resolved or discarded red card.",
+S,12,Smoke Bomb,Basic,Silver,1,,,Basic Skill,3,"Place the Smoke bomb token in radius; enemy heroes cannot target you or another unit if the Smoke bomb token is on a straight line between that enemy hero and their target.",
+P4,,Flurry of Blows,IV,Purple,,,,Ultimate,,"Each time after you perform an attack action, you may repeat it once on a different target.",
+R1,9,Crane Stance,I,Red,5,5,3,Attack,,"Target a unit adjacent to you.
+After the attack: Push an enemy unit adjacent to you up to 3 spaces.",
+R2A,9,Tiger Stance,II,Red,5,5,4,Attack,,"Target a unit adjacent to you.
+After the attack: You may move 1 space to a space adjacent to the target. Push an enemy unit adjacent to you up to 3 spaces.",Initiative
+R2B,9,Viper Stance,II,Red,5,5,5,Attack,4,"Target a unit adjacent to you.
+After the attack: You may swap with a Smoke bomb in radius.",Defense
+R3A,10,Dragon Stance,III,Red,6,5,4,Attack,,"Target a unit adjacent to you.
+After the attack: You may move 1 or 2 spaces to a space adjacent to the target. Push an enemy unit adjacent to you up to 3 spaces.",Movement
+R3B,10,Cobra Stance,III,Red,6,5,5,Attack,4,"Target a unit adjacent to you.
+After the attack: You may swap with a Smoke bomb in radius; if you do, you may place the Smoke bomb into a space in radius.",Defense
+B1,10,Trip Mine,I,Blue,4,2,,Skill,3,"Place 2 Mine tokens, 1 blast and 1 dud, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able.",
+B2A,11,Death Grenade,II,Blue,4,2,,Skill,2,"Place a Grenade token into a space in radius. End of turn: Up to 1 enemy hero adjacent to that token discards a card, or is defeated. Remove the Grenade token.",Initiative
+B2B,11,Cluster Mine,II,Blue,4,2,,Skill,3,"Place 3 Mine tokens, 1 blast and 2 duds, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able.",Attack
+B3A,11,Holy Death Grenade,III,Blue,5,2,,Skill,2,"Place a Grenade token into a space in radius. End of turn: Up to 2 enemy heroes adjacent to that token discard a card, or are defeated. Remove the Grenade token.",Initiative
+B3B,11,Minefield,III,Blue,5,2,,Skill,3,"Place 3 Mine tokens, 2 blasts and 1 dud, facedown in radius; units may move through them; remove mine tokens after an enemy hero moves through them; for every blast removed, that hero discards a card, if able.",Attack
+G1,2,Poof!,I,Green,,3,,Defense - Ranged,3,"Swap with a Smoke bomb token in range; if you do, block the attack.",Defense
+G2A,2,Inner Strength,II,Green,2,3,,Skill,,"This round: Double your item bonuses.",Attack
+G2B,2,Vanish,II,Green,,3,,Defense - Ranged,4,"Swap with a Smoke bomb token in range; if you do, block the attack.",Defense
+G3A,1,Perfect Self,III,Green,3,3,,Skill,,"Choose one, or both —
+• This round: Double your item bonuses.
+• Take a Tier II card from your deck and add it to your dashboard as a permanent item.",Range
+G3B,1,Ruse,III,Green,,3,,Defense - Ranged,4,"Swap with a Smoke bomb in range; if you do, block the attack. You may place the Smoke bomb into a space in range.",Radius

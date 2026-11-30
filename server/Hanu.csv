@@ -22,7 +22,7 @@ D,13,Fight And Flight,Basic,Gold,1,2,2,Basic Attack,,"Target a unit adjacent to 
 If the target is not defeated, After the attack: If able, move 3 spaces in a straight line.",
 DH,12,Fight Or Flight,H,Gold,1,1,1,Basic Skill,,"Target a hero adjacent to you.
 If the target is not defeated, After the attack:
-If able, move 3 spaces in a straight line.",Attack
+If able, move 3 spaces in a straight line.",
 B3B,11,That Way!,III,Blue,5,3,,Skill,3,"A friendly hero in radius chooses a distance of 1, 2 or 3; move both of you that number of spaces in the same direction of your choice.
 ( Both must be moved the full distance, or neither one moves. )",Initiative
 R3A,10,Trusted Sidekick,III,Red,5,5,4,Attack - Ranged,4,"Choose one, or both, in any order —
@@ -38,7 +38,7 @@ R3B,10,Pile On,III,Red,6,5,5,Attack - Ranged,4,"Choose one, or both, in any orde
 • Target a unit adjacent to you.
 • Target a minion in range, adjacent to your friendly hero.",Radius
 G3B,1,See Nothing,III,Green,2,2,,Skill,3,"Swap with an enemy hero in radius.
-You may move 1 space.",Radius
+You may move 1 space.",Range
 G3A,1,Monkey Business,III,Green,2,2,,Skill,2,"Swap two friendly units in radius.
 You may move 1 space.",Defense
-P,,The Ultimate Trick,IV,Purple,,,,Ultimate,,"You choose the next action, and how it is performed, for a hero you target with the “Hurry Up!”.",
+P4,,The Ultimate Trick,IV,Purple,,,,Ultimate,,"You choose the next action, and how it is performed, for a hero you target with the “Hurry Up!”.",

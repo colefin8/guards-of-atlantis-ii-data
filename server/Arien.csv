@@ -28,5 +28,5 @@ DH,10,Ceremonial Blade,H,Gold,1,1,3,Basic Attack,,"Target a hero adjacent to you
 Before the attack: You may move a minion that is adjacent to the target 1 space.",
 B3B,10,Deluge,III,Blue,6,3,,Movement,1,"**This turn:** Enemy heroes in radius cannot fast travel, or move more than 1 space with a movement action.",Attack
 B3A,10,Master Duelist,III,Blue,6,3,,Defense,,"Ignore all minion defense modifiers.
-**This round:** You are immune to attack actions of all enemy heroes, except this attacker.",Radius
-P,,Living Tsunami,IV,Purple,,,,Ultimate,,"Once per turn, before performing an Attack action, you may move 1 space.",
+**This round:** You are immune to attack actions of all enemy heroes, except this attacker.",Range
+P4,,Living Tsunami,IV,Purple,,,,Ultimate,,"Once per turn, before performing an Attack action, you may move 1 space.",

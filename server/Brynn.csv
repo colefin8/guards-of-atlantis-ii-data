@@ -36,6 +36,6 @@ B2A,10,Cover Tracks,II,Blue,5,3,,Skill,3,"Swap with either a unit adjacent to yo
 You may move 1 space.",Defense
 B2B,10,Mountain Guide,II,Blue,5,3,,Skill,4,"You may move a friendly unit, which is adjacent to you, up to 2 spaces. If an enemy hero in radius is adjacent to 3 or more obstacles, move a different friendly unit in radius up to 2 spaces.",Attack
 B3A,11,Hide Traces,III,Blue,6,3,,Skill,3,"Swap with either a unit adjacent to you, or with an enemy hero in radius who is adjacent to 3 or more obstacles.
-Move up to 2 spaces.",Radius
+Move up to 2 spaces.",Range
 B3B,11,Expedition Leader,III,Blue,6,3,,Skill,4,"You may move a friendly unit, which is adjacent to you, up to 3 spaces. If an enemy hero in radius is adjacent to 3 or more obstacles, move a different friendly unit in radius up to 3 spaces.",Attack
-P,,Over The Top,IV,Purple,,,,Ultimate,,"While you are performing actions, all enemy heroes in play count as being adjacent to 3 or more obstacles.",
+P4,,Over The Top,IV,Purple,,,,Ultimate,,"While you are performing actions, all enemy heroes in play count as being adjacent to 3 or more obstacles.",

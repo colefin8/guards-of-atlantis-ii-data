@@ -10,7 +10,7 @@ G3B,5,Future Proof,III,Green,3,2,,Skill,4,"Choose one —
 • This turn: Friendly heroes in radius are immune to enemy actions.",Initiative
 B1,8,Time Snare,I,Blue,3,2,,Skill - Ranged,2,"An enemy hero in range who has already resolved a card this turn discards a card, if able.",
 B2A,9,Time Trap,II,Blue,4,2,,Skill - Ranged,3,"An enemy hero in range who has already resolved a card this turn discards a card, if able.",Defense
-B2B,9,Time Loop,II,Blue,4,2,,Skill - Ranged,4,Swap with an enemy hero in range who has already resolved a card this turn.,Radius
+B2B,9,Time Loop,II,Blue,4,2,,Skill - Ranged,4,"Swap with an enemy hero in range who has already resolved a card this turn.",Attack
 B3A,9,Time Bomb,III,Blue,4,2,,Skill - Ranged,3,"An enemy hero in range who has already resolved a card this turn discards a card, or is defeated.",Movement
 B3B,9,Time Warp,III,Blue,4,2,,Skill - Ranged,4,"Choose one —
 • Swap with an enemy hero in range who has already resolved a card this turn.
@@ -18,11 +18,11 @@ B3B,9,Time Warp,III,Blue,4,2,,Skill - Ranged,4,"Choose one —
 R1,7,Temporal Punch,I,Red,7,3,9,Attack,,"Target a unit adjacent to you; when defending, the enemy hero must use the Initiative value of their card and items instead of the Defense value of their card and items.
 (Minion defense modifiers are applied as normal.)",
 R2A,7,Temporal Slam,II,Red,7,3,11,Attack,,"Target a unit adjacent to you; when defending, the enemy hero must use the Initiative value of their card and items instead of the Defense value of their card and items.",Initiative
-R2B,7,Flashback,II,Red,6,3,5,Attack,,"Target a unit adjacent to you. After the attack:
+R2B,7,Flashback,II,Red,6,3,5,Attack,3,"Target a unit adjacent to you. After the attack:
 You may place 3 Glitch tokens in radius, with at least two spaces between each token;
 if you do, up to 1 enemy hero in radius swaps with a Glitch token of their choice.
 End of turn: Remove all Glitch tokens.",Defense
-R3A,8,Temporal Judgment,III,Red,8,3,12,Attack,,"Target a unit adjacent to you; when defending, the enemy hero must use the Initiative value of their card and items instead of the Defense value of their card and items.",Radius
+R3A,8,Temporal Judgment,III,Red,8,3,12,Attack,,"Target a unit adjacent to you; when defending, the enemy hero must use the Initiative value of their card and items instead of the Defense value of their card and items.",Range
 R3B,8,Déjà Vu,III,Red,7,3,6,Attack,3,"Target a unit adjacent to you. After the attack:
 You may place 2 Glitch tokens in radius, with at least two spaces between each token;
 if you do, up to 1 enemy hero in radius swaps with a Glitch token of their choice.
@@ -36,4 +36,4 @@ Next turn: Heroes with lower initiative act before heroes with higher initiative
 (Resolve ties as normal.)",
 DH,10,Tear in Time,H,Gold,1,1,3,Basic Attack,,"Target a hero adjacent to you.
 After the attack: Next Turn: Heroes with lower initiative act before heroes with higher initiative. This effect ignores immunity.",
-P,,Alternative Timelines,IV,Purple,,,,Ultimate,,"You may play two cards each turn; if you do, after the cards are revealed, retrieve one of your unresolved cards.",
+P4,,Alternative Timelines,IV,Purple,,,,Ultimate,,"You may play two cards each turn; if you do, after the cards are revealed, retrieve one of your unresolved cards.",
